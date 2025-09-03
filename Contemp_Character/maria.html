@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Santos | The Global Filipino</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="profile-container">
+                        <img class="profile-pic" src="img/profile.jpg" alt="profile pic">
+                </div>
+                <h1>Maria Santos</h1>
+                <p class="tagline">"Bridging worlds, one line of code at a time"</p>
+                <p>IT Professional | Digital Nomad | Proud Filipina</p>
+            </div>
+        </header>
+
+        <nav>
+            <div class="nav-content">
+                <button class="nav-btn active" onclick="showSection('blog')"><i class="fas fa-blog"></i> Blog</button>
+                <button class="nav-btn" onclick="showSection('about')"><i class="fas fa-user"></i> About</button>
+                <button class="nav-btn" onclick="showSection('journey')"><i class="fas fa-road"></i> My Journey</button>
+                <button class="nav-btn" onclick="showSection('analysis')"><i class="fas fa-chart-pie"></i> SWOT Analysis</button>
+                <button class="nav-btn" onclick="showSection('contact')"><i class="fas fa-envelope"></i> Connect</button>
+            </div>
+        </nav>
+
+        <div class="content">
+            <!-- Blog Section -->
+            <div class="section active" id="blog">
+                <h2>Latest Posts</h2>
+                
+                <article class="blog-post">
+                    <div class="post-header">
+                        <div class="post-date"><i class="far fa-calendar"></i> September 2, 2025</div>
+                        <h3 class="post-title">When Your Internet Dies During a Client Call (Again)</h3>
+                        <div class="mood-indicator">
+                            <span class="mood-emoji">😤</span>
+                            <span class="post-mood">Mood: Frustrated but Resilient</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Picture this: I'm presenting a critical system architecture to executives from a Fortune 500 company, and right at the climax of my presentation... *poof* - internet dies. Again.</p>
+                        
+                        <p>So there I was, frantically hotspotting from my phone while explaining to confused American executives why the brilliant Filipina developer they hired just disappeared mid-sentence. <span class="highlight">This is the reality of being globally competitive while working from a country where basic infrastructure is still a luxury.</span></p>
+
+                        <div class="interactive-element" onclick="toggleContent('post1-details')">
+                            <span><i class="fas fa-lightbulb"></i> Click to see how I turned this weakness into a strength</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="hidden-content" id="post1-details">
+                            <p>You know what I did? I called them back and said, "This is exactly why you need Filipino developers. We don't just solve problems in perfect conditions - we innovate under pressure." Turns out, my ability to quickly adapt and find solutions impressed them more than my original presentation would have. They ended up giving me a bigger project. 🎉</p>
+                            <div class="swot-tag weakness">Weakness</div>
+                            <div class="swot-tag strength">Strength</div>
+                        </div>
+                        
+                        <p>The irony? I spend my days creating digital solutions that could revolutionize how this country works, but I can't even get stable internet to present them. Yet here I am, still coding, still dreaming, still believing we can do better.</p>
+                        
+                        <p><strong>Tonight's lesson:</strong> Sometimes our biggest weaknesses force us to develop our greatest strengths. 💪</p>
+                        
+                        <div style="margin-top: 1.5rem;">
+                            <div class="swot-tag weakness">Infrastructure Issues</div>
+                            <div class="swot-tag strength">Adaptability</div>
+                            <div class="swot-tag opportunity">Global Recognition</div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-header">
+                        <div class="post-date"><i class="far fa-calendar"></i> August 28, 2025</div>
+                        <h3 class="post-title">Family Video Call: "Bakit Hindi Ka Pa Nag-Aasawa?"</h3>
+                        <div class="mood-indicator">
+                            <span class="mood-emoji">😅</span>
+                            <span class="post-mood">Mood: Amused but Pressured</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>Sunday family video call agenda:</p>
+                        <p>1. Health updates ✓<br>
+                        2. Weather complaints ✓<br>
+                        3. "Maria, bakit hindi ka pa nag-aasawa?" ✓✓✓</p>
+
+                        <p>I tried explaining that I'm building my career, saving for their future, and literally supporting the family economy. <span class="highlight">Apparently, coding for international clients doesn't count as "real success" until there's a wedding ring involved.</span></p>
+
+                        <div class="interactive-element" onclick="toggleContent('post2-details')">
+                            <span><i class="fas fa-thinking"></i> The real struggle behind the humor</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="hidden-content" id="post2-details">
+                            <p>What they don't see: I work 12-hour days, tutor Korean students until 11 PM, and send home 40% of my salary. I haven't bought new clothes in 6 months because every extra peso goes to my sister's college tuition and my brother's fishing boat repairs.</p>
+                            <p>But how do you explain that the "opportunity" of global work comes with the "threat" of sacrificing personal life? How do you tell your parents that their daughter's success comes at the cost of everything they think makes a woman complete?</p>
+                            <div class="swot-tag opportunity">Financial Independence</div>
+                            <div class="swot-tag threat">Social Pressure</div>
+                        </div>
+
+                        <p>The hardest part? They're not wrong to worry. I AM sacrificing a lot. But right now, this family needs my brain more than the world needs another wedding. 🎓💻</p>
+
+                        <p><strong>Plot twist:</strong> My mom ended the call by saying she's proud of me. Sometimes love looks like nagging. ❤️</p>
+
+                        <div style="margin-top: 1.5rem;">
+                            <div class="swot-tag opportunity">Global Income</div>
+                            <div class="swot-tag weakness">Work-Life Balance</div>
+                            <div class="swot-tag strength">Family Support</div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="blog-post">
+                    <div class="post-header">
+                        <div class="post-date"><i class="far fa-calendar"></i> August 25, 2025</div>
+                        <h3 class="post-title">Singapore vs Manila: A Tale of Two Cities</h3>
+                        <div class="mood-indicator">
+                            <span class="mood-emoji">🌏</span>
+                            <span class="post-mood">Mood: Reflective</span>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <p>One year ago, I was walking through Marina Bay Sands, feeling like I owned the world. Clean streets, perfect WiFi, salary that made my parents cry with joy. I was living the OFW dream.</p>
+
+                        <p>Then Dad got sick.</p>
+
+                        <p><span class="highlight">Suddenly, all that global success felt meaningless when I couldn't be there for my family.</span> I had to choose: career peak or family crisis. Guess which one won?</p>
+
+                        <div class="interactive-element" onclick="toggleContent('post3-details')">
+                            <span><i class="fas fa-comment"></i> The real cost of coming home</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="hidden-content" id="post3-details">
+                            <p><strong>What I left behind in Singapore:</strong></p>
+                            <ul>
+                                <li>SGD 8,000/month salary</li>
+                                <li>World-class healthcare</li>
+                                <li>Efficient public transport</li>
+                                <li>Career advancement opportunities</li>
+                                <li>International networking</li>
+                            </ul>
+                            <p><strong>What I came home to in Manila:</strong></p>
+                            <ul>
+                                <li>PHP 60,000/month salary (if I'm lucky)</li>
+                                <li>Traffic that eats 3 hours of my day</li>
+                                <li>Brownouts during important calls</li>
+                                <li>Family that needed me</li>
+                                <li>A country that needs fixing</li>
+                            </ul>
+                            <div class="swot-tag weakness">Brain Drain</div>
+                            <div class="swot-tag strength">Family Values</div>
+                        </div>
+
+                        <p>Now I'm here, earning less but feeling more. Fighting daily battles with infrastructure while building world-class solutions. The irony isn't lost on me.</p>
+
+                        <p><strong>Truth bomb:</strong> Sometimes the bravest thing you can do is come home and try to fix what's broken instead of escaping to what's perfect. 🇵🇭</p>
+
+                        <div style="margin-top: 1.5rem;">
+                            <div class="swot-tag opportunity">Local Impact</div>
+                            <div class="swot-tag threat">Income Loss</div>
+                            <div class="swot-tag strength">Cultural Roots</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- About Section -->
+            <div class="section" id="about">
+                <h2>About Me</h2>
+                
+                <div class="about-grid">
+                    <div class="quick-facts">
+                        <h3>Quick Facts</h3>
+                        <div class="fact-item">
+                            <span class="fact-label">Age:</span>
+                            <span>28 years old</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Location:</span>
+                            <span>Manila, Philippines</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Role:</span>
+                            <span>Senior IT Developer</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Side Hustle:</span>
+                            <span>Online English Tutor</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Education:</span>
+                            <span>BS Computer Science</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Hometown:</span>
+                            <span>Bataan</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Languages:</span>
+                            <span>Filipino, English, Basic Korean</span>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-label">Dream:</span>
+                            <span>Tech company employing Filipinos</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3>My Story</h3>
+                        <p>I am Maria Santos, and I represent the modern Filipino paradox. I'm globally competitive but locally constrained, individually successful but collectively struggling.</p>
+                        
+                        <p>Born and raised in Bataan, eldest of four kids to two dedicated teachers who instilled in me the value of education and hard work. I graduated with a Computer Science degree, worked in Singapore for two years, and returned home when family needed me.</p>
+
+                        <div class="interactive-element" onclick="toggleContent('about-details')">
+                            <span><i class="fas fa-star"></i> What makes me the "Global Filipino"?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="hidden-content" id="about-details">
+                            <p><strong>I embody the Filipino experience in globalization:</strong></p>
+                            <ul>
+                                <li><strong>World-class talent:</strong> I compete with developers from Silicon Valley and win projects</li>
+                                <li><strong>Infrastructure struggles:</strong> But I code world-class solutions while dealing with brownouts</li>
+                                <li><strong>Family-first culture:</strong> Success means nothing if family suffers</li>
+                                <li><strong>Economic pressures:</strong> I earn global rates but face local costs and family obligations</li>
+                                <li><strong>National identity:</strong> I could work anywhere, but I choose to stay and help build the Philippines</li>
+                            </ul>
+                        </div>
+
+                        <p>Today, I work with international clients while tutoring Korean students online, supporting my family, and dreaming of building a tech company that proves Filipinos don't need to leave home to succeed globally.</p>
+
+                        <p><strong>I am the bridge between what Filipinos can become and what the Philippines currently allows us to be.</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Journey Section -->
+            <div class="section" id="journey">
+                <h2>My Journey</h2>
+                
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4>2019 - College Graduate</h4>
+                        <p><strong>The Dreamer Phase:</strong> Fresh BS Computer Science graduate, excited about global opportunities. First job at a local startup earning PHP 25,000/month.</p>
+                        <div class="swot-tag strength">Fresh Talent</div>
+                        <div class="swot-tag opportunity">Tech Boom</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>2021 - Singapore Breakthrough</h4>
+                        <p><strong>The Global Phase:</strong> Got hired by a Singaporean tech company. SGD 8,000/month salary, world-class infrastructure, international exposure. Living the OFW dream.</p>
+                        <div class="swot-tag strength">Global Recognition</div>
+                        <div class="swot-tag opportunity">High Income</div>
+                        <div class="swot-tag weakness">Family Distance</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>2023 - The Choice</h4>
+                        <p><strong>The Crisis Phase:</strong> Dad diagnosed with diabetes, mom struggling with medical bills, brother's fishing boat damaged by storm. Had to choose: career peak or family crisis.</p>
+                        <div class="swot-tag weakness">Brain Drain Dilemma</div>
+                        <div class="swot-tag threat">Health Crisis</div>
+                        <div class="swot-tag strength">Family Values</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>2024 - Coming Home</h4>
+                        <p><strong>The Return Phase:</strong> Moved back to Manila, took a 60% pay cut, but gained peace of mind. Started freelancing with international clients and tutoring online.</p>
+                        <div class="swot-tag opportunity">Freelance Market</div>
+                        <div class="swot-tag weakness">Infrastructure Issues</div>
+                        <div class="swot-tag strength">Adaptability</div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <h4>2025 - Present Day</h4>
+                        <p><strong>The Builder Phase:</strong> Balancing local challenges with global opportunities. Planning to start a tech company that employs Filipino talent. Proving we don't need to leave to succeed.</p>
+                        <div class="swot-tag opportunity">Startup Dreams</div>
+                        <div class="swot-tag threat">Competition</div>
+                        <div class="swot-tag strength">Local Knowledge</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SWOT Analysis Section -->
+            <div class="section" id="analysis">
+                <h2>My SWOT Analysis</h2>
+                <p>Here's how globalization's forces shape my daily reality:</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-card strength">
+                        <div class="stat-number">4</div>
+                        <h3>Strengths</h3>
+                        <p>Adaptability, World-class Skills, Resilience, Cultural Bridge</p>
+                    </div>
+                    
+                    <div class="stat-card weakness">
+                        <div class="stat-number">4</div>
+                        <h3>Weaknesses</h3>
+                        <p>Brain Drain Impact, Infrastructure Limits, Corruption Effects, Limited Local Opportunities</p>
+                    </div>
+                    
+                    <div class="stat-card opportunity">
+                        <div class="stat-number">4</div>
+                        <h3>Opportunities</h3>
+                        <p>Digital Economy, Global Demand, Investment Potential, Innovation Space</p>
+                    </div>
+                    
+                    <div class="stat-card threat">
+                        <div class="stat-number">4</div>
+                        <h3>Threats</h3>
+                        <p>Economic Competition, Security Issues, Inequality Growth, Import Flooding</p>
+                    </div>
+                </div>
+
+                <div class="blog-post">
+                    <div class="post-header">
+                        <h3 class="post-title">How SWOT Elements Affect My Daily Life</h3>
+                    </div>
+                    <div class="post-content">
+                        <h4>🌅 My Morning (Strengths vs Weaknesses)</h4>
+                        <p>I wake up to check international stock markets on my phone (global connectivity) while stepping over the same pothole that's been "under repair" for 2 years (infrastructure failure). My adaptability kicks in as I find three different routes to work because construction projects funded by ghost budgets never get finished.</p>
+
+                        <h4>💼 My Workday (Opportunities vs Threats)</h4>
+                        <p>I present brilliant solutions to Silicon Valley executives via video call, earning global rates and gaining international respect. Then the power goes out mid-presentation, forcing me to hotspot from my phone and work from a coffee shop. Meanwhile, my company considers outsourcing to cheaper Chinese firms.</p>
+
+                        <h4>🏠 My Evening (Personal Impact)</h4>
+                        <p>I tutor Korean students online, leveraging the global demand for English education. But I also receive calls from my brother whose fishing livelihood is threatened by territorial disputes. I send remittances home while planning to invest savings in a startup that could employ local talent.</p>
+
+                        <div class="interactive-element" onclick="toggleContent('swot-details')">
+                            <span><i class="fas fa-chart-bar"></i> See detailed SWOT breakdown</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="hidden-content" id="swot-details">
+                            <h4>STRENGTHS in Action:</h4>
+                            <ul>
+                                <li><strong>Adaptability:</strong> Switch seamlessly between English with clients and Tagalog with family</li>
+                                <li><strong>World-class talent:</strong> Compete globally and win projects against international developers</li>
+                                <li><strong>Resilience:</strong> Work through brownouts, find solutions under pressure</li>
+                                <li><strong>Cultural bridge:</strong> Connect Filipino values with global business standards</li>
+                            </ul>
+                            
+                            <h4>WEAKNESSES that Constrain:</h4>
+                            <ul>
+                                <li><strong>Brain drain victim:</strong> Had to return from Singapore, sacrificing career peak for family</li>
+                                <li><strong>Infrastructure limitations:</strong> Work from coffee shops when home internet fails</li>
+                                <li><strong>Corruption impact:</strong> Navigate unfinished roads, delayed projects, wasted resources</li>
+                                <li><strong>Limited local opportunities:</strong> Talent exceeds available high-quality positions</li>
+                            </ul>
+                            
+                            <h4>OPPORTUNITIES I Pursue:</h4>
+                            <ul>
+                                <li><strong>Digital economy:</strong> Online tutoring generates additional income streams</li>
+                                <li><strong>Global demand:</strong> International clients value Filipino developers highly</li>
+                                <li><strong>Investment potential:</strong> Plan to use remittances for tech startup</li>
+                                <li><strong>Innovation space:</strong> Could solve local problems with global-standard solutions</li>
+                            </ul>
+                            
+                            <h4>THREATS I Face:</h4>
+                            <ul>
+                                <li><strong>Economic competition:</strong> Companies consider cheaper alternatives from other countries</li>
+                                <li><strong>National security:</strong> Brother's fishing affected by territorial disputes</li>
+                                <li><strong>Widening inequality:</strong> My success contrasts sharply with family's struggles</li>
+                                <li><strong>Import competition:</strong> Father's business killed by cheap foreign products</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Section -->
+            <div class="section" id="contact">
+                <h2>Let's Connect</h2>
+                
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3><i class="fas fa-globe"></i> Professional</h3>
+                        <p>Looking for a Filipino developer who understands both global standards and local challenges? Let's talk about how we can build solutions that work for everyone.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" class="social-btn github"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-btn email"><i class="far fa-envelope"></i></a>
+                        </div>
+                        <p><strong>Email:</strong> maria.santos.dev@email.com</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3><i class="fas fa-handshake"></i> Collaboration</h3>
+                        <p>Interested in supporting Filipino tech talent? Want to discuss the global Filipino experience? I'm always open to meaningful conversations about bridging worlds.</p>
+                        <div class="interactive-element" onclick="toggleContent('collab-details')">
+                            <span><i class="fas fa-lightbulb"></i> What I'm working on</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="hidden-content" id="collab-details">
+                            <p><strong>Current Projects:</strong></p>
+                            <ul>
+                                <li>Planning a tech startup that employs remote Filipino developers</li>
+                                <li>Mentoring young Filipino programmers</li>
+                                <li>Building solutions for local infrastructure challenges</li>
+                                <li>Writing about the Global Filipino experience</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Students & Researchers</h3>
+                        <p>Studying globalization's impact on Filipino workers? Need insights into the brain drain phenomenon? Happy to share my perspective on being a Global Filipino.</p>
+                        <p><strong>Available for:</strong></p>
+                        <ul style="text-align: left; max-width: 250px; margin: 1rem auto;">
+                            <li>Academic interviews</li>
+                            <li>Case study participation</li>
+                            <li>Career mentoring</li>
+                            <li>Speaking engagements</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="blog-post">
+                    <div class="post-header">
+                        <h3 class="post-title">My Message to the World</h3>
+                    </div>
+                    <div class="post-content">
+                        <p><strong>"I am Maria Santos, and I represent millions of Filipinos caught between worlds."</strong></p>
+                        
+                        <p>We are globally competitive yet locally constrained. We build solutions for Silicon Valley while our own streets flood. We earn in dollars while our families struggle with pesos. We are world-class talents trapped in third-world systems.</p>
+
+                        <p>But here's what makes us special: <span class="highlight">We don't just adapt to globalization—we humanize it.</span> We bring heart to technology, family values to corporate success, and resilience to every challenge.</p>
+
+                        <p>Globalization isn't just happening TO us—we are actively shaping it. Every line of code I write, every student I tutor, every remittance I send home is my way of building bridges between what the world needs and what the Philippines can offer.</p>
+
+                        <p><strong>We are not just surviving globalization. We are making it more Filipino—and that makes it better for everyone.</strong></p>
+
+                        <div style="text-align: center; margin-top: 2rem;">
+                            <div class="swot-tag strength">Resilient</div>
+                            <div class="swot-tag opportunity">Global</div>
+                            <div class="swot-tag strength">Filipino</div>
+                            <div class="swot-tag opportunity">Proud</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 Maria Santos - The Global Filipino Blog</p>
+            <p>Bridging worlds, one story at a time. 🌍❤️🇵🇭</p>
+        </footer>
+    </div>
+
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+
+            // Remove active class from all nav buttons
+            const navButtons = document.querySelectorAll('.nav-btn');
+            navButtons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Add active class to clicked button
+            event.target.classList.add('active');
+            
+            // Scroll to top
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function toggleContent(contentId) {
+            const content = document.getElementById(contentId);
+            const isVisible = content.style.display === 'block';
+            
+            if (isVisible) {
+                content.style.display = 'none';
+            } else {
+                content.style.display = 'block';
+            }
+        }
+
+        // Back to top button
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.style.display = 'flex';
+            } else {
+                backToTopBtn.style.display = 'none';
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Add some interactive behavior
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add hover effects to blog posts
+            const blogPosts = document.querySelectorAll('.blog-post');
+            blogPosts.forEach(post => {
+                post.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                
+                post.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Initialize first section as active
+            document.querySelector('.nav-btn.active').click();
+        });
+
+        // Random mood updates (just for fun)
+        const moods = ['😊', '💻', '🚀', '💪', '🌟', '🎯', '💡', '🔥'];
+        setInterval(() => {
+            const moodEmojis = document.querySelectorAll('.mood-emoji');
+            moodEmojis.forEach(emoji => {
+                if (Math.random() > 0.95) { // 5% chance every interval
+                    const randomMood = moods[Math.floor(Math.random() * moods.length)];
+                    emoji.textContent = randomMood;
+                }
+            });
+        }, 3000);
+    </script>
+</body>
+</html>
